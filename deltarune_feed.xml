@@ -5,14 +5,21 @@
     <link>https://boards.4chan.org/v/</link>
     <description>New threads mentioning Deltarune on 4chan's /v/ board, checked hourly</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:48:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:59:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/lrptm/deltarune-watch/main/deltarune_feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>(no subject)</title>
-      <link>https://boards.4chan.org/v/thread/754156108/</link>
-      <guid isPermaLink="true">https://boards.4chan.org/v/thread/754156108/</guid>
-      <pubDate>Fri, 18 Dec 2026 23:17:56 +0000</pubDate>
-      <description>NOOOOOOO, this is literally white genocide.&lt;br&gt;&lt;br&gt;How do we cope bros?</description>
+      <link>https://boards.4chan.org/v/thread/754173796/</link>
+      <guid isPermaLink="true">https://boards.4chan.org/v/thread/754173796/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:34:05 +0000</pubDate>
+      <description>Why was there a large baby growing lab in a planet cracking mining vessel?</description>
+    </item>
+    <item>
+      <title>(no subject)</title>
+      <link>https://boards.4chan.org/v/thread/754175941/</link>
+      <guid isPermaLink="true">https://boards.4chan.org/v/thread/754175941/</guid>
+      <pubDate>Sat, 19 Dec 2026 07:53:35 +0000</pubDate>
+      <description>Xbox GamePass subscriptions are higher now than they were two weeks ago btw. Nice boycott, reminds me when you took a break screaming about trans genocide to play hogsharts legacy</description>
     </item>
   </channel>
 </rss>
